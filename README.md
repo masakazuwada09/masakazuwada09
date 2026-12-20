@@ -60,7 +60,7 @@
 - 🌱 Learning **Python, Ruby, C, C#, React Native**
 - 🤝 Open to collaborate on **AI Projects**
 - 💬 Ask me about **React, React Native, Laravel**
-- 🌐 Portfolio: https://masakazu.netlify.app/
+- 🌐 Portfolio: https://masakazu.cv
 - 📫 Email: **masakazuwada09@gmail.com**
 - ⚡ Fun fact: *I don’t push bugs. I commit features.*
 
